@@ -35,5 +35,11 @@
     "naam": "Shell Pieter Nieuwland",
     "adres": "Pieter Nieuwlandstraat 112, 3514 HL Utrecht",
     "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/shell-pieter-nieuwland-nieuwlandstraat-112--tm_3643"
+  },
+  {
+    "id": "tango-franciscusdreef",
+    "naam": "Tango Franciscusdreef",
+    "adres": "Franciscusdreef 45, 3565 AB Utrecht",
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/tango-franciscusdreef-45--tm_3575"
   }
 ]
