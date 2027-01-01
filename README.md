@@ -24,7 +24,6 @@ Alleen Euro 95 wordt opgeslagen (`FUELS` in het script). Per brandstof wordt de 
 | `prijs_sinds` | sinds wanneer deze prijs ongewijzigd in dit bestand staat |
 | `alle_bronnen` | de prijs per bron, ter vergelijking |
 
-`tankslim_ververst_op` is het moment waarop Tankslim al zijn prijzen voor het laatst heeft ververst. Dat tijdstip geldt voor alle stations tegelijk.
 
 ## Handmatig draaien
 

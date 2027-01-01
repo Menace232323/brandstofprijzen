@@ -12,7 +12,6 @@
       "id": "iesberts",
       "naam": "Iesberts",
       "adres": "Gageldijk 12, 3566 ME Utrecht",
-      "tankslim_ververst_op": null,
       "prijzen": {
         "euro95": {
           "prijs": 2.029,
@@ -30,7 +29,6 @@
       "id": "ok-express-schweitzerdreef",
       "naam": "OK Express Schweitzerdreef",
       "adres": "Albert Schweitzerdreef 12, 3562 MA Utrecht",
-      "tankslim_ververst_op": null,
       "prijzen": {
         "euro95": {
           "prijs": 2.119,
@@ -47,7 +45,6 @@
       "id": "ok-eykmanlaan",
       "naam": "OK Eykmanlaan",
       "adres": "Eykmanlaan 1201, 3571 KH Utrecht",
-      "tankslim_ververst_op": null,
       "prijzen": {
         "euro95": {
           "prijs": 2.089,
@@ -64,7 +61,6 @@
       "id": "shell-stam-n230",
       "naam": "Shell Stam (N230)",
       "adres": "Maarsseveense Poort 2, 3602 AN Maarssen",
-      "tankslim_ververst_op": null,
       "prijzen": {
         "euro95": {
           "prijs": 2.129,
@@ -81,7 +77,6 @@
       "id": "esso-express-biltse-rading",
       "naam": "Esso Express Biltse Rading",
       "adres": "Biltse Rading 100, 3573 PR Utrecht",
-      "tankslim_ververst_op": null,
       "prijzen": {
         "euro95": {
           "prijs": 1.999,
@@ -98,7 +93,6 @@
       "id": "shell-pieter-nieuwland",
       "naam": "Shell Pieter Nieuwland",
       "adres": "Pieter Nieuwlandstraat 112, 3514 HL Utrecht",
-      "tankslim_ververst_op": null,
       "prijzen": {
         "euro95": {
           "prijs": 2.099,

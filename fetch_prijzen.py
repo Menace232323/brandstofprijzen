@@ -202,7 +202,6 @@ def main():
             }
         result.append({
             "id": st["id"], "naam": st["naam"], "adres": st["adres"],
-            "tankslim_ververst_op": checked,
             "prijzen": prijzen,
         })
 
