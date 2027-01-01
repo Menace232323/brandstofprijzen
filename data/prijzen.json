@@ -1,9 +1,11 @@
 {
-  "opgehaald_op": "2027-01-01T15:32:34+01:00",
+  "opgehaald_op": "2027-01-01T15:42:43+01:00",
   "bronnen_voorrang": [
     "iesberts",
-    "tankmaat",
-    "tankslim"
+    "tankmaat"
+  ],
+  "brandstoffen": [
+    "euro95"
   ],
   "stations": [
     {
@@ -12,16 +14,6 @@
       "adres": "Gageldijk 12, 3566 ME Utrecht",
       "tankslim_ververst_op": null,
       "prijzen": {
-        "diesel": {
-          "prijs": 1.959,
-          "bron": "iesberts",
-          "gewijzigd_bron": "2027-01-01T07:01+01:00",
-          "prijs_sinds": "2027-01-01T07:01+01:00",
-          "alle_bronnen": {
-            "iesberts": 1.959,
-            "tankmaat": 1.959
-          }
-        },
         "euro95": {
           "prijs": 2.029,
           "bron": "iesberts",
@@ -30,34 +22,6 @@
           "alle_bronnen": {
             "iesberts": 2.029,
             "tankmaat": 2.019
-          }
-        },
-        "euro98": {
-          "prijs": 2.229,
-          "bron": "iesberts",
-          "gewijzigd_bron": "2027-01-01T07:01+01:00",
-          "prijs_sinds": "2027-01-01T07:01+01:00",
-          "alle_bronnen": {
-            "iesberts": 2.229,
-            "tankmaat": 2.219
-          }
-        },
-        "hvo100": {
-          "prijs": 2.159,
-          "bron": "iesberts",
-          "gewijzigd_bron": "2027-01-01T07:01+01:00",
-          "prijs_sinds": "2027-01-01T07:01+01:00",
-          "alle_bronnen": {
-            "iesberts": 2.159
-          }
-        },
-        "lpg": {
-          "prijs": 0.899,
-          "bron": "iesberts",
-          "gewijzigd_bron": "2027-01-01T07:01+01:00",
-          "prijs_sinds": "2027-01-01T07:01+01:00",
-          "alle_bronnen": {
-            "iesberts": 0.899
           }
         }
       }
@@ -68,15 +32,6 @@
       "adres": "Albert Schweitzerdreef 12, 3562 MA Utrecht",
       "tankslim_ververst_op": null,
       "prijzen": {
-        "diesel": {
-          "prijs": 2.019,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.019
-          }
-        },
         "euro95": {
           "prijs": 2.119,
           "bron": "tankmaat",
@@ -84,15 +39,6 @@
           "prijs_sinds": "2027-01-01T06:35+01:00",
           "alle_bronnen": {
             "tankmaat": 2.119
-          }
-        },
-        "euro98": {
-          "prijs": 2.479,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.479
           }
         }
       }
@@ -103,15 +49,6 @@
       "adres": "Eykmanlaan 1201, 3571 KH Utrecht",
       "tankslim_ververst_op": null,
       "prijzen": {
-        "diesel": {
-          "prijs": 2.019,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.019
-          }
-        },
         "euro95": {
           "prijs": 2.089,
           "bron": "tankmaat",
@@ -119,15 +56,6 @@
           "prijs_sinds": "2027-01-01T06:35+01:00",
           "alle_bronnen": {
             "tankmaat": 2.089
-          }
-        },
-        "euro98": {
-          "prijs": 2.329,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.329
           }
         }
       }
@@ -138,15 +66,6 @@
       "adres": "Maarsseveense Poort 2, 3602 AN Maarssen",
       "tankslim_ververst_op": null,
       "prijzen": {
-        "diesel": {
-          "prijs": 2.009,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.009
-          }
-        },
         "euro95": {
           "prijs": 2.129,
           "bron": "tankmaat",
@@ -154,15 +73,6 @@
           "prijs_sinds": "2027-01-01T06:35+01:00",
           "alle_bronnen": {
             "tankmaat": 2.129
-          }
-        },
-        "euro98": {
-          "prijs": 2.489,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2026-12-30T16:35+01:00",
-          "prijs_sinds": "2026-12-30T16:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.489
           }
         }
       }
@@ -173,15 +83,6 @@
       "adres": "Biltse Rading 100, 3573 PR Utrecht",
       "tankslim_ververst_op": null,
       "prijzen": {
-        "diesel": {
-          "prijs": 1.969,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 1.969
-          }
-        },
         "euro95": {
           "prijs": 1.999,
           "bron": "tankmaat",
@@ -199,15 +100,6 @@
       "adres": "Pieter Nieuwlandstraat 112, 3514 HL Utrecht",
       "tankslim_ververst_op": null,
       "prijzen": {
-        "diesel": {
-          "prijs": 1.999,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 1.999
-          }
-        },
         "euro95": {
           "prijs": 2.099,
           "bron": "tankmaat",
@@ -216,25 +108,9 @@
           "alle_bronnen": {
             "tankmaat": 2.099
           }
-        },
-        "euro98": {
-          "prijs": 2.499,
-          "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
-          "alle_bronnen": {
-            "tankmaat": 2.499
-          }
         }
       }
     }
   ],
-  "fouten": [
-    "iesberts/tankslim: HTTPError: HTTP Error 403: Forbidden",
-    "ok-express-schweitzerdreef/tankslim: HTTPError: HTTP Error 403: Forbidden",
-    "ok-eykmanlaan/tankslim: HTTPError: HTTP Error 403: Forbidden",
-    "shell-stam-n230/tankslim: HTTPError: HTTP Error 403: Forbidden",
-    "esso-express-biltse-rading/tankslim: HTTPError: HTTP Error 403: Forbidden",
-    "shell-pieter-nieuwland/tankslim: HTTPError: HTTP Error 403: Forbidden"
-  ]
+  "fouten": []
 }
