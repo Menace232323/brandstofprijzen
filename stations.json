@@ -41,5 +41,11 @@
     "naam": "Tango Franciscusdreef",
     "adres": "Franciscusdreef 45, 3565 AB Utrecht",
     "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/tango-franciscusdreef-45--tm_3575"
+  },
+  {
+    "id": "shell-albert-schweitzerdreef",
+    "naam": "Shell Albert Schweitzerdreef",
+    "adres": "Albert Schweitzerdreef 15, 3562 MA Utrecht",
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/shell-albert-schweitzerdreef-15--tm_3639"
   }
 ]
