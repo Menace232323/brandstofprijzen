@@ -4,42 +4,36 @@
     "naam": "Iesberts",
     "adres": "Gageldijk 12, 3566 ME Utrecht",
     "iesberts": "https://superagent-f03e7956.base44.app/functions/getPrijzen",
-    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/iesberts-gageldijk-12--tm_7320",
-    "tankslim": "https://www.tankslim.app/nl/station/iesberts-utrecht"
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/iesberts-gageldijk-12--tm_7320"
   },
   {
     "id": "ok-express-schweitzerdreef",
     "naam": "OK Express Schweitzerdreef",
     "adres": "Albert Schweitzerdreef 12, 3562 MA Utrecht",
-    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/ok-express-schweitzerdreef-albert-12--tm_3632",
-    "tankslim": "https://www.tankslim.app/nl/station/express-schweitzerdreef-utrecht"
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/ok-express-schweitzerdreef-albert-12--tm_3632"
   },
   {
     "id": "ok-eykmanlaan",
     "naam": "OK Eykmanlaan",
     "adres": "Eykmanlaan 1201, 3571 KH Utrecht",
-    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/ok-eykmanlaan-1201--tm_3653",
-    "tankslim": "https://www.tankslim.app/nl/station/ok-utrecht-eijkmanlaan"
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/ok-eykmanlaan-1201--tm_3653"
   },
   {
     "id": "shell-stam-n230",
     "naam": "Shell Stam (N230)",
     "adres": "Maarsseveense Poort 2, 3602 AN Maarssen",
-    "tankmaat": "https://www.tankmaat.nl/tankstation/maarssen/shell-stam-n230-maarsseveense-poort-2--tm_3512",
-    "tankslim": "https://www.tankslim.app/nl/station/shell-station-maarssen"
+    "tankmaat": "https://www.tankmaat.nl/tankstation/maarssen/shell-stam-n230-maarsseveense-poort-2--tm_3512"
   },
   {
     "id": "esso-express-biltse-rading",
     "naam": "Esso Express Biltse Rading",
     "adres": "Biltse Rading 100, 3573 PR Utrecht",
-    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/esso-express-biltse-rading-100--tm_3678",
-    "tankslim": "https://www.tankslim.app/nl/station/esso-express-utrecht-biltse-rading"
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/esso-express-biltse-rading-100--tm_3678"
   },
   {
     "id": "shell-pieter-nieuwland",
     "naam": "Shell Pieter Nieuwland",
     "adres": "Pieter Nieuwlandstraat 112, 3514 HL Utrecht",
-    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/shell-pieter-nieuwland-nieuwlandstraat-112--tm_3643",
-    "tankslim": "https://www.tankslim.app/nl/station/shell-station-pieter-nieuwland-utrecht"
+    "tankmaat": "https://www.tankmaat.nl/tankstation/utrecht/shell-pieter-nieuwland-nieuwlandstraat-112--tm_3643"
   }
 ]

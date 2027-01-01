@@ -36,6 +36,7 @@ OUTPUT = ROOT / "data" / "prijzen.json"
 TZ = ZoneInfo("Europe/Amsterdam")
 UA = "brandstofprijzen-dagelijks/1.0 (prive gebruik, 1x per dag)"
 PRIORITY = ["iesberts", "tankmaat", "tankslim"]
+FUELS = ["euro95"]  # alleen deze brandstoffen in de uitvoer
 
 MAANDEN = {
     "jan": 1, "januari": 1, "feb": 2, "februari": 2, "mrt": 3, "maart": 3,
@@ -180,7 +181,7 @@ def main():
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{st['id']}/{src}: {type(e).__name__}: {e}")
 
-        fuels = sorted({k for d in per_source.values() for k in d})
+        fuels = [f for f in FUELS if any(f in d for d in per_source.values())]
         prev_fuels = previous.get(st["id"], {}).get("prijzen", {})
         prijzen = {}
         for f in fuels:
@@ -207,7 +208,8 @@ def main():
 
     doc = {
         "opgehaald_op": now.isoformat(timespec="seconds"),
-        "bronnen_voorrang": PRIORITY,
+        "bronnen_voorrang": [s for s in PRIORITY if any(st.get(s) for st in stations)],
+        "brandstoffen": FUELS,
         "stations": result,
         "fouten": errors,
     }

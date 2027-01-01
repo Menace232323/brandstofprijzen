@@ -10,9 +10,9 @@ Dagelijks opgehaalde brandstofprijzen van een paar vaste tankstations rond Utrec
 
 1. **iesberts**: het prijzen-endpoint van iesberts.com (alleen voor Iesberts)
 2. **tankmaat**: stationspagina op tankmaat.nl
-3. **tankslim**: stationspagina op tankslim.app
+3. ~~tankslim~~: uitgeschakeld, tankslim.app weigert verzoeken vanaf servers (403)
 
-Per brandstof wordt de prijs gekozen van de bron met de hoogste voorrang die een waarde heeft.
+Alleen Euro 95 wordt opgeslagen (`FUELS` in het script). Per brandstof wordt de prijs gekozen van de bron met de hoogste voorrang die een waarde heeft.
 
 ## Velden per brandstof
 
