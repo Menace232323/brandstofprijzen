@@ -1,5 +1,5 @@
 {
-  "opgehaald_op": "2027-01-01T15:42:43+01:00",
+  "opgehaald_op": "2027-01-02T07:33:47+01:00",
   "bronnen_voorrang": [
     "iesberts",
     "tankmaat"
@@ -20,7 +20,7 @@
           "prijs_sinds": "2027-01-01T07:01+01:00",
           "alle_bronnen": {
             "iesberts": 2.029,
-            "tankmaat": 2.019
+            "tankmaat": 2.029
           }
         }
       }
@@ -79,12 +79,12 @@
       "adres": "Biltse Rading 100, 3573 PR Utrecht",
       "prijzen": {
         "euro95": {
-          "prijs": 1.999,
+          "prijs": 2.019,
           "bron": "tankmaat",
-          "gewijzigd_bron": "2027-01-01T06:35+01:00",
-          "prijs_sinds": "2027-01-01T06:35+01:00",
+          "gewijzigd_bron": "2027-01-02T02:35+01:00",
+          "prijs_sinds": "2027-01-02T07:33+01:00",
           "alle_bronnen": {
-            "tankmaat": 1.999
+            "tankmaat": 2.019
           }
         }
       }
@@ -101,6 +101,38 @@
           "prijs_sinds": "2027-01-01T06:35+01:00",
           "alle_bronnen": {
             "tankmaat": 2.099
+          }
+        }
+      }
+    },
+    {
+      "id": "tango-franciscusdreef",
+      "naam": "Tango Franciscusdreef",
+      "adres": "Franciscusdreef 45, 3565 AB Utrecht",
+      "prijzen": {
+        "euro95": {
+          "prijs": 2.089,
+          "bron": "tankmaat",
+          "gewijzigd_bron": "2026-12-31T16:35+01:00",
+          "prijs_sinds": "2026-12-31T16:35+01:00",
+          "alle_bronnen": {
+            "tankmaat": 2.089
+          }
+        }
+      }
+    },
+    {
+      "id": "shell-albert-schweitzerdreef",
+      "naam": "Shell Albert Schweitzerdreef",
+      "adres": "Albert Schweitzerdreef 15, 3562 MA Utrecht",
+      "prijzen": {
+        "euro95": {
+          "prijs": 2.119,
+          "bron": "tankmaat",
+          "gewijzigd_bron": "2027-01-01T06:35+01:00",
+          "prijs_sinds": "2027-01-01T06:35+01:00",
+          "alle_bronnen": {
+            "tankmaat": 2.119
           }
         }
       }
